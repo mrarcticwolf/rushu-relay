@@ -1,0 +1,732 @@
+{
+	"answer_dmg": 0.22,
+	"blows": {
+		"goku": {
+			"beam_big_wave": {
+				"dmg": 0.0,
+				"every": 0.0,
+				"kind": "beam",
+				"reach": 140.0,
+				"ticks": 40,
+				"use": "big_wave"
+			},
+			"beam_gold_wave": {
+				"dmg": 0.0,
+				"every": 0.0,
+				"kind": "beam",
+				"reach": 140.0,
+				"ticks": 40,
+				"use": "gold_wave"
+			},
+			"beam_wave": {
+				"dmg": 0.0,
+				"every": 0.0,
+				"kind": "beam",
+				"reach": 140.0,
+				"ticks": 40,
+				"use": "wave"
+			},
+			"beam_wave_ssj": {
+				"dmg": 0.0,
+				"every": 0.0,
+				"kind": "beam",
+				"reach": 140.0,
+				"ticks": 40,
+				"use": "wave_ssj"
+			},
+			"behind": {
+				"dmg": 520.0,
+				"every": 0.318,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"big": {
+				"charge": 0.85,
+				"dmg": 320.0,
+				"dmg2": 900.0,
+				"every": 0.14,
+				"ki": 0.35,
+				"kind": "blast",
+				"reach": 136.4
+			},
+			"blast": {
+				"dmg": 150.0,
+				"ki": 0.12,
+				"kind": "blast",
+				"rate": 6.667,
+				"reach": 171.6,
+				"small": true
+			},
+			"chain0": {
+				"dmg": 320.0,
+				"every": 0.112,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"chain1": {
+				"after": [
+					"chain0",
+					"dash_tap"
+				],
+				"dmg": 340.0,
+				"every": 0.134,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"chain2": {
+				"after": [
+					"chain1"
+				],
+				"dmg": 380.0,
+				"every": 0.112,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"chain3": {
+				"after": [
+					"chain2"
+				],
+				"dmg": 420.0,
+				"every": 0.134,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"chain4": {
+				"after": [
+					"chain3"
+				],
+				"dmg": 650.0,
+				"every": 0.146,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"counter": {
+				"dmg": 700.0,
+				"every": 0.224,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"dash_heavy": {
+				"dmg": 820.0,
+				"every": 0.199,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"dash_tap": {
+				"dmg": 420.0,
+				"every": 0.127,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"fist": {
+				"dmg": 1700.0,
+				"every": 0.112,
+				"kind": "melee",
+				"reach": 3.4,
+				"ticks": 1,
+				"use": "meteor"
+			},
+			"grab": {
+				"dmg": 0.0,
+				"every": 0.1,
+				"ki": 1.0,
+				"kind": "grab",
+				"reach": 6.0
+			},
+			"heavy1": {
+				"dmg": 560.0,
+				"every": 0.185,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"heavy2": {
+				"dmg": 640.0,
+				"every": 0.169,
+				"kind": "melee",
+				"reach": 5.7
+			},
+			"heavy3": {
+				"dmg": 720.0,
+				"every": 0.234,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"heavy4": {
+				"dmg": 860.0,
+				"every": 0.227,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"lift": {
+				"dmg": 600.0,
+				"every": 0.184,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"max": {
+				"dmg": 200.0,
+				"every": 0.0,
+				"kind": "burst",
+				"reach": 6.0,
+				"ticks": 1,
+				"use": "max"
+			},
+			"revenge": {
+				"dmg": 760.0,
+				"every": 0.202,
+				"kind": "melee",
+				"reach": 5.7,
+				"ticks": 1,
+				"use": "revenge"
+			},
+			"roll_l": {
+				"dmg": 620.0,
+				"every": 0.201,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"roll_r": {
+				"dmg": 620.0,
+				"every": 0.201,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"rush": {
+				"dmg": 300.0,
+				"every": 0.28,
+				"kind": "melee",
+				"reach": 3.4,
+				"ticks": 1,
+				"use": "barrage"
+			},
+			"rush_end": {
+				"dmg": 900.0,
+				"every": 0.114,
+				"kind": "melee",
+				"reach": 4.1,
+				"ticks": 1,
+				"use": "barrage"
+			},
+			"rush_hit": {
+				"dmg": 260.0,
+				"every": 0.114,
+				"kind": "super",
+				"reach": 4.1,
+				"ticks": 6,
+				"use": "barrage"
+			},
+			"slash": {
+				"dmg": 600.0,
+				"every": 0.193,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"slash_air": {
+				"dmg": 660.0,
+				"every": 0.201,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"smash": {
+				"charge": 0.6,
+				"dmg": 900.0,
+				"dmg2": 1800.0,
+				"every": 0.17,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"step_behind": {
+				"dmg": 900.0,
+				"every": 0.2,
+				"kind": "melee",
+				"reach": 3.4,
+				"ticks": 1,
+				"use": "step_behind"
+			},
+			"strike": {
+				"charge": 0.65,
+				"dmg": 600.0,
+				"dmg2": 1500.0,
+				"every": 0.42,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"throw": {
+				"after": [
+					"grab"
+				],
+				"dmg": 1100.0,
+				"every": 0.25,
+				"kind": "throw",
+				"reach": 6.0
+			},
+			"tick_big_wave": {
+				"dmg": 400.0,
+				"every": 0.06,
+				"kind": "tick",
+				"most": 4800.0,
+				"reach": 140.0,
+				"ticks": 60,
+				"use": "big_wave"
+			},
+			"tick_gold_wave": {
+				"dmg": 408.333,
+				"every": 0.06,
+				"kind": "tick",
+				"most": 4900.0,
+				"reach": 140.0,
+				"ticks": 60,
+				"use": "gold_wave"
+			},
+			"tick_wave": {
+				"dmg": 216.667,
+				"every": 0.06,
+				"kind": "tick",
+				"most": 2600.0,
+				"reach": 140.0,
+				"ticks": 60,
+				"use": "wave"
+			},
+			"tick_wave_ssj": {
+				"dmg": 250.0,
+				"every": 0.06,
+				"kind": "tick",
+				"most": 3000.0,
+				"reach": 140.0,
+				"ticks": 60,
+				"use": "wave_ssj"
+			},
+			"vanish_d": {
+				"dmg": 700.0,
+				"every": 0.301,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"vanish_n": {
+				"dmg": 640.0,
+				"every": 0.323,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"vanish_u": {
+				"dmg": 620.0,
+				"every": 0.301,
+				"kind": "melee",
+				"reach": 3.4
+			}
+		},
+		"vegeta": {
+			"assault_slam": {
+				"dmg": 1000.0,
+				"every": 0.2,
+				"kind": "melee",
+				"reach": 3.4,
+				"ticks": 1,
+				"use": "assault"
+			},
+			"beam_cannon": {
+				"dmg": 0.0,
+				"every": 0.0,
+				"kind": "beam",
+				"reach": 140.0,
+				"ticks": 40,
+				"use": "cannon"
+			},
+			"beam_flash": {
+				"dmg": 0.0,
+				"every": 0.0,
+				"kind": "beam",
+				"reach": 140.0,
+				"ticks": 40,
+				"use": "flash"
+			},
+			"behind": {
+				"dmg": 580.0,
+				"every": 0.329,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"big": {
+				"charge": 0.85,
+				"dmg": 320.0,
+				"dmg2": 900.0,
+				"every": 0.14,
+				"ki": 0.35,
+				"kind": "blast",
+				"reach": 136.4
+			},
+			"blast": {
+				"dmg": 115.0,
+				"ki": 0.12,
+				"kind": "blast",
+				"rate": 10.0,
+				"reach": 171.6,
+				"small": true
+			},
+			"burst": {
+				"dmg": 500.0,
+				"every": 0.0,
+				"kind": "burst",
+				"reach": 7.5,
+				"ticks": 1,
+				"use": "burst"
+			},
+			"chain0": {
+				"dmg": 320.0,
+				"every": 0.138,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"chain1": {
+				"after": [
+					"chain0",
+					"dash_tap"
+				],
+				"dmg": 340.0,
+				"every": 0.166,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"chain2": {
+				"after": [
+					"chain1"
+				],
+				"dmg": 380.0,
+				"every": 0.138,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"chain3": {
+				"after": [
+					"chain2"
+				],
+				"dmg": 420.0,
+				"every": 0.138,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"chain4": {
+				"after": [
+					"chain3"
+				],
+				"dmg": 650.0,
+				"every": 0.153,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"counter": {
+				"dmg": 760.0,
+				"every": 0.268,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"dash_heavy": {
+				"dmg": 900.0,
+				"every": 0.269,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"dash_tap": {
+				"dmg": 460.0,
+				"every": 0.198,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"grab": {
+				"dmg": 0.0,
+				"every": 0.1,
+				"ki": 1.0,
+				"kind": "grab",
+				"reach": 6.0
+			},
+			"heavy1": {
+				"dmg": 600.0,
+				"every": 0.239,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"heavy2": {
+				"dmg": 660.0,
+				"every": 0.238,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"heavy3": {
+				"dmg": 760.0,
+				"every": 0.219,
+				"kind": "melee",
+				"reach": 5.7
+			},
+			"heavy4": {
+				"dmg": 900.0,
+				"every": 0.247,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"lift": {
+				"dmg": 640.0,
+				"every": 0.312,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"max": {
+				"dmg": 200.0,
+				"every": 0.0,
+				"kind": "burst",
+				"reach": 6.0,
+				"ticks": 1,
+				"use": "max"
+			},
+			"revenge": {
+				"dmg": 840.0,
+				"every": 0.269,
+				"kind": "melee",
+				"reach": 5.7,
+				"ticks": 1,
+				"use": "revenge"
+			},
+			"roll_l": {
+				"dmg": 660.0,
+				"every": 0.259,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"roll_r": {
+				"dmg": 660.0,
+				"every": 0.259,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"rush": {
+				"dmg": 300.0,
+				"every": 0.28,
+				"kind": "melee",
+				"reach": 3.4,
+				"ticks": 1,
+				"use": "assault"
+			},
+			"rush_end": {
+				"dmg": 900.0,
+				"every": 0.136,
+				"kind": "melee",
+				"reach": 4.1,
+				"ticks": 1,
+				"use": "assault"
+			},
+			"rush_hit": {
+				"dmg": 260.0,
+				"every": 0.136,
+				"kind": "held",
+				"reach": 4.1,
+				"ticks": 7,
+				"use": "assault"
+			},
+			"slash": {
+				"dmg": 640.0,
+				"every": 0.249,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"slash_air": {
+				"dmg": 720.0,
+				"every": 0.259,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"smash": {
+				"charge": 0.6,
+				"dmg": 900.0,
+				"dmg2": 1800.0,
+				"every": 0.17,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"strike": {
+				"charge": 0.65,
+				"dmg": 600.0,
+				"dmg2": 1500.0,
+				"every": 0.42,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"throw": {
+				"after": [
+					"grab"
+				],
+				"dmg": 1100.0,
+				"every": 0.25,
+				"kind": "throw",
+				"reach": 6.0
+			},
+			"tick_cannon": {
+				"dmg": 225.0,
+				"every": 0.06,
+				"kind": "tick",
+				"most": 2700.0,
+				"reach": 140.0,
+				"ticks": 60,
+				"use": "cannon"
+			},
+			"tick_flash": {
+				"dmg": 450.0,
+				"every": 0.06,
+				"kind": "tick",
+				"most": 5400.0,
+				"reach": 140.0,
+				"ticks": 60,
+				"use": "flash"
+			},
+			"vanish_d": {
+				"dmg": 780.0,
+				"every": 0.349,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"vanish_n": {
+				"dmg": 700.0,
+				"every": 0.389,
+				"kind": "melee",
+				"reach": 3.4
+			},
+			"vanish_u": {
+				"dmg": 680.0,
+				"every": 0.412,
+				"kind": "melee",
+				"reach": 3.4
+			}
+		}
+	},
+	"gap": 16.0,
+	"guard_refill": 0.3,
+	"guard_take": 0.18,
+	"hp": 16000.0,
+	"ki": 5.0,
+	"ki_rate": 1.5,
+	"ki_start": 1.0,
+	"max_time": 10.0,
+	"moves": {
+		"assault": {
+			"ki": 2.0,
+			"sp": 0,
+			"who": "vegeta"
+		},
+		"barrage": {
+			"ki": 2.0,
+			"sp": 0,
+			"who": "goku"
+		},
+		"base": {
+			"ki": 0.0,
+			"sp": 0,
+			"who": "goku"
+		},
+		"big_wave": {
+			"beam": 4800.0,
+			"ki": 5.0,
+			"max": true,
+			"sp": 1,
+			"who": "goku"
+		},
+		"burst": {
+			"ki": 0.0,
+			"sp": 1,
+			"who": "vegeta"
+		},
+		"cannon": {
+			"beam": 2700.0,
+			"ki": 2.0,
+			"sp": 0,
+			"who": "vegeta"
+		},
+		"flash": {
+			"beam": 5400.0,
+			"ki": 5.0,
+			"max": true,
+			"sp": 1,
+			"who": "vegeta"
+		},
+		"focus": {
+			"gives": 1.5,
+			"ki": 0.0,
+			"sp": 1,
+			"who": "goku"
+		},
+		"gold_wave": {
+			"beam": 4900.0,
+			"ki": 5.0,
+			"max": true,
+			"sp": 1,
+			"who": "goku"
+		},
+		"max": {
+			"ki": 0.0,
+			"needs_ki": 5.0,
+			"needs_sp": 1,
+			"sp": 0
+		},
+		"meteor": {
+			"ki": 2.0,
+			"sp": 0,
+			"who": "goku"
+		},
+		"overcharge": {
+			"ki": 0.0,
+			"sp": 1,
+			"who": "vegeta"
+		},
+		"revenge": {
+			"ki": 0.0,
+			"sp": 1
+		},
+		"sense": {
+			"ki": 0.0,
+			"sp": 1,
+			"who": "goku"
+		},
+		"ssj": {
+			"ki": 0.0,
+			"sp": 2,
+			"who": "goku"
+		},
+		"step_behind": {
+			"ki": 0.0,
+			"sp": 1,
+			"who": "goku"
+		},
+		"surge": {
+			"gives": 2.0,
+			"ki": 0.0,
+			"sp": 1,
+			"who": "goku"
+		},
+		"wave": {
+			"beam": 2600.0,
+			"ki": 2.0,
+			"sp": 0,
+			"who": "goku"
+		},
+		"wave_ssj": {
+			"beam": 3000.0,
+			"ki": 2.0,
+			"sp": 0,
+			"who": "goku"
+		}
+	},
+	"protocol": 6,
+	"round": 180.0,
+	"sp": 5,
+	"sp_every": 20.0,
+	"sp_start": 2,
+	"states": {
+		"CHARGE": 5,
+		"GUARD": 6,
+		"KO": 13,
+		"SUPER": 7,
+		"THROWN": 24,
+		"ULT": 8
+	},
+	"style": {
+		"goku": 0.95,
+		"vegeta": 1.1
+	}
+}

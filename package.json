@@ -1,8 +1,8 @@
 {
   "name": "rushu-relay",
-  "version": "1.0.0",
+  "version": "6.0.0",
   "private": true,
-  "description": "Small WebSocket room relay for Rush U multiplayer",
+  "description": "Room server of Rush U multiplayer (protocol 6): it owns the rooms, the hearts, the crates and every blow of a duel",
   "main": "server.js",
   "scripts": { "start": "node server.js", "test": "node test.js" },
   "engines": { "node": ">=20" },
